@@ -1,0 +1,7 @@
+[package]
+name = "adv2026_1"
+version = "1.0.0"
+
+[[bin]]
+name = "adv"
+path = "main.rs"
